@@ -15,7 +15,9 @@
   </head>
   <body class="page">
     <header class="header page-section">
-      <p class="header__logo" aria-hidden="true">&lt;/HTML&gt;</p>
+      <a class="header__logo" href="./index.html" aria-label="На главную">
+        &lt;/html&gt;
+      </a>
       <h1 class="header__title">Закрывающий тег</h1>
     </header>
 
@@ -30,7 +32,7 @@
               srcset="./images/curiosity-small.avif"
             />
             <img
-              class="card__image card__image_curiosity"
+              class="card__image filter-saturate"
               src="./images/curiosity.webp"
               alt="На столе у окна стоит компьютер, рыжий кот смотрит на вечерний город"
               width="1254"
@@ -110,7 +112,7 @@
               srcset="./images/beginning-small.avif"
             />
             <img
-              class="card__image card__image_beginning"
+              class="card__image filter-sepia"
               src="./images/beginning.webp"
               alt="Первые строки кода на экране старого компьютера в полосах утреннего света"
               width="1254"
@@ -191,7 +193,7 @@
               srcset="./images/sunrise-small.avif"
             />
             <img
-              class="card__image card__image_sunrise"
+              class="card__image filter-brightness"
               src="./images/sunrise.webp"
               alt="Рыжий кот на крыше встречает рассвет над рекой и городскими мостами"
               width="1254"
@@ -270,7 +272,7 @@
               srcset="./images/metropolis-small.avif"
             />
             <img
-              class="card__image card__image_metropolis"
+              class="card__image filter-contrast-saturate"
               src="./images/metropolis.webp"
               alt="Поезд пересекает проспект среди небоскрёбов в неоновых огнях"
               width="1254"
@@ -351,7 +353,7 @@
               srcset="./images/campfire-small.avif"
             />
             <img
-              class="card__image card__image_campfire"
+              class="card__image filter-hue-rotate"
               src="./images/campfire.webp"
               alt="Четверо друзей у костра на берегу горного озера под звёздным небом"
               width="1254"
@@ -434,7 +436,7 @@
               srcset="./images/laboratory-small.avif"
             />
             <img
-              class="card__image card__image_laboratory"
+              class="card__image filter-contrast"
               src="./images/laboratory.webp"
               alt="Светящаяся колба среди мониторов и приборов в лаборатории"
               width="1254"
@@ -514,7 +516,7 @@
               srcset="./images/headphones-small.avif"
             />
             <img
-              class="card__image card__image_headphones"
+              class="card__image filter-grayscale-brightness"
               src="./images/headphones.webp"
               alt="Наушники лежат рядом с клавиатурой и усилителем, за окном ночной дождь"
               width="1254"
@@ -595,7 +597,7 @@
               srcset="./images/horizon-small.avif"
             />
             <img
-              class="card__image card__image_horizon"
+              class="card__image filter-saturate-brightness"
               src="./images/horizon.webp"
               alt="Оранжевый фургон едет по извилистой дороге к горам на горизонте"
               width="1254"
@@ -666,9 +668,7 @@
           </div>
         </div>
       </article>
-    </main>
 
-    <footer class="footer">
       <button
         class="button save-button"
         type="button"
@@ -681,7 +681,7 @@
         </svg>
         <span class="button__text">Сохранить на память</span>
       </button>
-    </footer>
+    </main>
 
     <dialog class="dialog" id="save-dialog" aria-labelledby="dialog-title">
       <svg width="39" height="39" aria-hidden="true">
@@ -692,7 +692,7 @@
       </p>
       <form class="dialog__form" method="dialog">
         <button class="button" type="submit">
-          <span class="button__text">ОК</span>
+          <span class="button__text">Ок</span>
         </button>
       </form>
     </dialog>

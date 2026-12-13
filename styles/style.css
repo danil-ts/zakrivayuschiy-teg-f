@@ -46,7 +46,19 @@
 }
 
 .header__logo {
+  justify-self: center;
   font-size: clamp(3.0625rem, 2.7104rem + 1.5024vw, 4.0625rem);
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.header__logo:hover {
+  opacity: 0.7;
+}
+
+.header__logo:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
 }
 
 .header__title {
@@ -87,35 +99,35 @@
   object-position: center;
 }
 
-.card__image_curiosity {
+.filter-saturate {
   filter: saturate(115%);
 }
 
-.card__image_beginning {
+.filter-sepia {
   filter: sepia(25%);
 }
 
-.card__image_sunrise {
+.filter-brightness {
   filter: brightness(108%);
 }
 
-.card__image_metropolis {
+.filter-contrast-saturate {
   filter: contrast(115%) saturate(120%);
 }
 
-.card__image_campfire {
+.filter-hue-rotate {
   filter: hue-rotate(-12deg);
 }
 
-.card__image_laboratory {
+.filter-contrast {
   filter: contrast(110%);
 }
 
-.card__image_headphones {
+.filter-grayscale-brightness {
   filter: grayscale(35%) brightness(90%);
 }
 
-.card__image_horizon {
+.filter-saturate-brightness {
   filter: saturate(125%) brightness(105%);
 }
 
@@ -227,13 +239,8 @@
   min-inline-size: 130px;
 }
 
-.footer {
-  display: flex;
-  justify-content: center;
-  margin-block-start: var(--section-gap, 50px);
-}
-
 .save-button {
+  justify-self: center;
   gap: 8px;
   max-inline-size: 100%;
   padding-block: 15px;
@@ -273,6 +280,10 @@
 .dialog__form {
   display: grid;
   grid-column: 1 / -1;
+}
+
+.dialog .button__text {
+  text-transform: uppercase;
 }
 
 @media (width <= 375px) {
